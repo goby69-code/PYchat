@@ -5,20 +5,12 @@ Le moteur, le modèle de langage, les quatre modes, les cent services et les fon
 
 ---
 
-## Ce que contient cette livraison
 
-| Élément | Fichier | Rôle |
-| --- | --- | --- |
-| Spot publicitaire | `video/spot-pychat-5.1.mp4` | 60 secondes, 1920 × 1080, voix off française, sous-titres incrustés |
-| Interface refondue | `ui/index.html` | Structure de l'écran, tous les identifiants attendus par le moteur |
-| Feuille de style | `ui/style.css` | Design system complet, thème clair et sombre, responsive |
-| Couche d'ergonomie | `ui/ux.js` | Palette de commandes, raccourcis, notifications, export Markdown, lecture vocale |
-| Moteur inchangé | `ui/chat.js` | Le `chat.js` d'origine, sans modification, pour garantir la compatibilité |
-| Logo | `ui/logo.svg` | Repris du paquet d'origine |
 
-L'archive `pychat-ui-refonte.zip` contient le dossier `ui/` prêt à être copié dans l'installation existante, avec un script d'application et une marche à suivre.
 
----
+
+
+
 
 ## Les quatre modes
 
